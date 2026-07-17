@@ -1,0 +1,10 @@
+#########
+#Descrition  to ignore sensitive file
+.venv/
+venv/
+ENV/
+__pycache__/
+*.pyc
+.DS_Store
+.idea/
+.vscode/
